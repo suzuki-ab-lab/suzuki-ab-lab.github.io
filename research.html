@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Research | SUZUKI LAB</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --serif: 'EB Garamond', 'Noto Serif JP', serif;
+      --sans:  'Noto Sans JP', sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #F8F5EF;
+      font-family: var(--sans);
+    }
+
+    nav {
+      background: #FDFBF8;
+      border-bottom: 1px solid #E2DDD5;
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav ul { list-style: none; display: flex; gap: 32px; }
+
+    nav a {
+      text-decoration: none;
+      color: #6B6760;
+      font-size: 14px;
+      letter-spacing: 0.1em;
+    }
+
+    nav a:hover { color: #2C2A26; }
+
+    .nav-logo {
+      font-size: 16px;
+      letter-spacing: 0.06em;
+      color: #2C2A26;
+      text-decoration: none;
+    }
+
+    .page-hero {
+      background: #2C2A26;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .page-hero-label {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: #6B6760;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .page-hero-title {
+      font-family: var(--serif);
+      font-size: 48px;
+      font-weight: 400;
+      color: #FFFFFF;
+      letter-spacing: 0.06em;
+    }
+
+    .content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 3rem;
+      font-size: 15px;
+      color: #6B6760;
+      text-decoration: none;
+    }
+
+    .back-link:hover { color: #2C2A26; }
+
+    /* セクション共通 */
+    .cv-section {
+      margin-bottom: 2rem;
+    }
+
+    .cv-section-title {
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 450;
+      color: #2C2A26;
+      padding-bottom: 0.2rem;
+      border-bottom: 1px solid #2C2A26;
+      margin-bottom: 0.1em;
+      letter-spacing: 0.04em;
+    }
+
+    /* 各アイテム共通 */
+    .cv-item {
+      display: grid;
+      grid-template-columns: 60px 1fr;
+      gap: 0 1.5rem;
+      padding: 0.8rem 0;
+      border-bottom: 1px solid #E2DDD5;
+    }
+
+    .cv-year {
+      font-family: var(--serif);
+      font-size: 13px;
+      color: #A09C96;
+      font-style: italic;
+      padding-top: 2px;
+    }
+
+    .cv-title {
+      font-size: 15px;
+      color: #2C2A26;
+      line-height: 1.6;
+      margin-bottom: 3px;
+    }
+
+   /* 同じ項目内で2本目以降の論文の前にスペースを空ける */
+   .cv-meta + .cv-title {
+     margin-top: 1rem;
+   }
+
+   .cv-title a {
+     color: #2C2A26;
+     text-decoration: underline;
+     text-underline-offset: 3px;
+    }
+
+   .cv-title a:hover {
+     color: #6B6760;
+    }
+
+    .cv-meta {
+      font-size: 13px;
+      color: #A09C96;
+      line-height: 1.6;
+    }
+
+    .cv-meta a {
+      color: #6B6760;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .cv-meta a:hover {
+     color: #2C2A26;
+    }
+
+
+    /* バッジ */
+    .badge {
+      display: inline-block;
+      font-size: 10px;
+      padding: 2px 8px;
+      border-radius: 10px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    .badge-peer {
+      background: #fddfdf;
+      color: #923061;
+      border: 1px solid #923061;
+    }
+
+    .badge-conf {
+      background: #E6F1FB;
+      color: #185694;
+      border: 1px solid #aa4c4c;
+    }
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">SUZUKI LAB</a>
+    <ul>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-hero">
+    <p class="page-hero-label">Publications</p>
+    <h1 class="page-hero-title">Research</h1>
+  </div>
+
+  <div class="content">
+
+    <a class="back-link" href="index.html">← Home</a>
+
+   <!-- プロフィール -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">プロフィール</h2>
+
+      <div class="cv-item">
+        <span class="cv-year"></span>
+        <div>
+          <p class="cv-title">鈴木文子（Ayako Suzuki）</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year"></span>
+        <div>
+          <p class="cv-title">専攻：社会心理学、偏見・差別、セクシュアリティ、ダイバーシティ</p>
+          <p class="cv-title">学位：博士（文学）（2023年3月大阪公立大学）</p>
+          <p class="cv-title">Researchmap：https://researchmap.jp/suzuki_ayaok</p>
+    
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- 職歴 -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">職歴</h2>
+
+      <div class="cv-item">
+        <span class="cv-year">2014–</span>
+        <div>
+          <p class="cv-title">公益社団法人 国際経済労働研究所　研究員</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2013–</span>
+        <div>
+          <p class="cv-title">その他、非常勤講師</p>
+          <p class="cv-meta">2026年度担当科目</p>
+           <p class="cv-meta">・大阪公立大学【人間行動学データ解析法３】【心理学実験】【感情・人格心理学特論】</p>
+           <p class="cv-meta">・関西大学【基礎演習２】【社会・集団・家族心理学】</p>
+           <p class="cv-meta">・京都ノートルダム女子大学【推測統計学ⅠＢ】【推測統計学ⅡＢ】</p>
+          <p class="cv-meta">過去担当科目【心理学への招待】【心理学概論】【専門演習】等</p>
+        </div>
+      </div>
+
+    </div>
+
+  <!-- 研究員歴 -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">研究員歴</h2>
+
+     <div class="cv-item">
+        <span class="cv-year">2024–</span>
+        <div>
+          <p class="cv-title">大阪公立大学 人権問題研究センター　客員研究員</p>
+        </div>
+      </div>
+
+     <div class="cv-item">
+        <span class="cv-year">2017–2019</span>
+        <div>
+          <p class="cv-title">大阪市立大学大学院文学研究科・都市文化研究センター　研究員</p>
+        </div>
+      </div>
+   
+  </div>
+
+
+
+
+    <!-- 著書 -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">著書</h2>
+
+      <div class="cv-item">
+        <span class="cv-year">2026</span>
+        <div>
+          <p class="cv-title">
+            <a href="https://www.nakanishiya.co.jp/book/b10171325.html" target="_blank">異性愛者はなぜゲイとレズビアンに否定的なのかー同性愛者への態度の心理学ー</a>
+          </p>
+          <p class="cv-meta">【ナカニシヤ出版，2026/7/10】</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 論文 -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">論文</h2>
+
+      <div class="cv-item">
+        <span class="cv-year">2020</span>
+        <div>
+          <p class="cv-title">
+            <a href="https://doi.org/10.4992/jjpsy.91.18052" target="_blank">カミングアウトによる態度変容－ジェンダー自尊心の調整効果－</a>
+            <span class="badge badge-peer">査読有</span>
+          </p>
+          <p class="cv-meta">鈴木文子・池上知子　心理学研究, 91, 235-245.</p>
+        </div>
+      </div>
+
+    
+      <div class="cv-item">
+        <span class="cv-year">2018</span>
+        <div>
+          <p class="cv-title">
+            <a href="https://doi.org/10.24544/ocu.20180402-007" target="_blank">異性愛者は同性愛者をどのようにみているか－社会的アイデンティティ理論と帰属理論の観点から－</a>
+            <span class="badge badge-peer">査読有</span>
+          </p>
+          <p class="cv-meta">鈴木文子・池上知子　都市文化研究, 20, 68-80.</p>
+        </div>
+      </div>
+
+
+      <div class="cv-item">
+        <span class="cv-year">2015</span>
+        <div>
+          <p class="cv-title">
+            <a href="https://cir.nii.ac.jp/crid/1050866901655656320" target="_blank">同性愛者に対する態度の規定因に関する検討：ジェンダー自尊心と性役割規範の観点から</a>
+            <span class="badge badge-peer">査読有</span>
+          </p>
+          <p class="cv-meta">鈴木文子・池上知子　人文研究（大阪市立大学大学院文学研究科紀要）, 66, 67-86.</p>
+          <p class="cv-title">
+            <a href="https://doi.org/10.14966/jssp.30.3_183" target="_blank">異性愛者のジェンダー自尊心と同性の同性愛者に対する態度</a>
+            <span class="badge badge-peer">査読有</span>
+          </p>
+          <p class="cv-meta">鈴木文子・池上知子　社会心理学研究, 30, 183-190.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- MISC -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">MISC</h2>
+
+      <div class="cv-item">
+        <span class="cv-year">2026</span>
+        <div>
+          <p class="cv-title">
+            <a href="https://www.iewri.or.jp/bulletin/voiceandviews/00_suzuki.html" target="_blank">労働組合の現場と研究の架け橋となるように</a>
+          </p>
+          <p class="cv-meta">鈴木文子　Int’lecowk, 1160, 17-20.</p>
+        </div>
+      </div>
+
+
+      <div class="cv-item">
+        <span class="cv-year">2024</span>
+        <div>
+          <p class="cv-title">
+            <a href="https://www.iewri.or.jp/bulletin/backnumber/bulletin1142.html" target="_blank">1990年代から2020年代のジェンダー・ギャップの変遷－共同意識調査『ON・I・ON2』調査結果より－</a>
+          </p>
+          <p class="cv-meta">鈴木文子　Int’lecowk, 1142, 16-28.</p>
+        </div>
+      </div>
+
+
+      <div class="cv-item">
+        <span class="cv-year">2023</span>
+        <div>
+          <p class="cv-title">
+            <a href="https://www.jprouso.or.jp/system/servlet/yusei.UserPage?pname=index&dir=lab&sub=reserch" target="_blank">労働組合における女性活躍の実現に向けて～JP労組の調査結果からみえてきた課題～</a>
+          </p>
+          <p class="cv-meta">鈴木文子　JP総研Research, 61, 46-55.</p>
+        </div>
+      </div>
+
+
+    </div>
+
+
+
+    <!-- 学会発表 -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">学会発表</h2>
+
+
+     <div class="cv-item">
+        <span class="cv-year">2025</span>
+        <div>
+          <p class="cv-title">労働者の仕事や組織への意識30年の変化</p>
+          <p class="cv-meta">向井有理子・鈴木文子・坪井翔・阿部晋吾　日本社会心理学会第66回大会自主企画ワークショップ　於東京大学</p>
+          <p class="cv-title">職場におけるジェンダー・ハラスメントの解消に向けて―第三者の介入行動を促進または阻害しうる要因―</p>
+          <p class="cv-meta">鈴木文子・向井有理子　日本社会心理学会第66回大会　於東京大学</p>
+          <p class="cv-title">正規労働者における給与満足度の男女差</p>
+          <p class="cv-meta">松本薫・山本耕平・鈴木文子　第78回数理社会学会大会　於青山学院大学　ポスター</p>
+        </div>
+      </div>
+
+     <div class="cv-item">
+        <span class="cv-year">2024</span>
+        <div>
+          <p class="cv-title">同性愛者に対する偏見や差別は（異性愛者にとって）対岸の火事？～ジェンダー格差という身近な火種～（企画代表・話題提供）</p>
+          <p class="cv-meta">企画代表者：鈴木文子、企画者：谷口友梨、話題提供者：鈴木文子、谷口友梨、田端拓哉、山本佳祐、指定討論者：橋本博文、司会者：谷口友梨　日本心理学会第88回大会公募シンポジウム　於熊本城ホール
+</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2023</span>
+        <div>
+          <p class="cv-title">労働組合における女性活躍推進に向けた取り組みの効果</p>
+          <p class="cv-meta">鈴木文子・向井有理子　日本グループ・ダイナミックス学会第69回大会　於高知工科大学　ポスター</p>
+          <p class="cv-title">「100年に1度の大変革」における自動車産業従業員の意識変化</p>
+          <p class="cv-meta">依藤佳世・坪井翔・鈴木文子・向井有理子・八木隆一郎　日本心理学会第87回大会　於神戸国際会議場・神戸国際展示場　ポスター</p>
+          <p class="cv-title">同性愛者に対する態度の規定因－ジェンダー自尊心の観点から－</p>
+          <p class="cv-meta">鈴木文子　日本心理学会第87回大会小講演　於神戸国際会議場・神戸国際展示場</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2022</span>
+        <div>
+          <p class="cv-title">組織における女性活躍推進に対する意識－潜在ランク理論による分析―</p>
+          <p class="cv-meta">鈴木文子・安達菜穂子　日本社会心理学会第63回大会　発表論文集p.1218　於京都橘大学　ポスター</p>
+          <p class="cv-title">心理的安全性とマイノリティ集団に対する偏見（話題提供）</p>
+          <p class="cv-meta">企画代表者：藤桂、企画者：阿部晋吾・大塚泰正、話題提供者：落合由子・丸山淳市・鈴木文子・一色翼、指定討論者：阿部晋吾・縄田健悟、司会者：藤桂　働く人のための心理学（３）－心理的安全性のこれまで・これから―　日本心理学会第86回大会公募シンポジウム　オンデマンド</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2019</span>
+        <div>
+          <p class="cv-title">同性愛者をめぐる葛藤場面での対処行動－社会状況および友人の態度による調整効果－</p>
+          <p class="cv-meta">鈴木文子・池上知子　関西心理学会第131回大会　発表論文集pp.55　於大阪教育大学　口頭</p>
+        </div>
+      </div>
+
+
+
+      <div class="cv-item">
+        <span class="cv-year">2018</span>
+        <div>
+          <p class="cv-title">何が教育現場における性的マイノリティをめぐる取り組みを妨げているのか</p>
+          <p class="cv-meta">鈴木文子・池上知子　関西心理学会第130回大会　発表論文集pp.50　於甲南大学　口頭</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2016</span>
+        <div>
+          <p class="cv-title">同性の友人からのカミングアウトによる態度変容－女性異性愛者のジェンダー自尊心との関係－</p>
+          <p class="cv-meta">鈴木文子・池上知子　日本社会心理学会第57回大会　発表論文集pp.216　於関西学院大学　ポスター</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2015</span>
+        <div>
+          <p class="cv-title">女性異性愛者のレズビアンに対する態度の規定因－ジェンダー自尊心と統制可能性の知覚が及ぼす影響－</p>
+          <p class="cv-meta">鈴木文子・池上知子　日本社会心理学会第56回大会　発表論文集pp.311　於東京女子大学　ポスター</p>
+        </div>
+      </div>
+
+     <div class="cv-item">
+        <span class="cv-year">2014</span>
+        <div>
+          <p class="cv-title">女性異性愛者のジェンダー自尊心とレズビアンに対する態度－同性愛者の性役割規範からの逸脱が及ぼす影響－</p>
+          <p class="cv-meta">鈴木文子・池上知子　関西心理学会第126回大会　発表論文集pp.44　於大阪市立大学　口頭</p>
+          <p class="cv-title">男性異性愛者のゲイに対する態度とジェンダー自尊心－同性愛者の性役割規範からの逸脱が及ぼす影響－</p>
+          <p class="cv-meta">鈴木文子・池上知子　日本社会心理学会第55回大会　発表論文集pp.291.　於北海道大学　ポスター</p>
+        </div>
+     </div>
+
+     <div class="cv-item">
+        <span class="cv-year">2013</span>
+        <div>
+          <p class="cv-title">同性愛者に対する態度の規定因－異性同性愛者と同性同性愛者の比較－</p>
+          <p class="cv-meta">鈴木文子・池上知子　日本社会心理学会第54回大会　発表論文集pp.371.　於沖縄国際大学　ポスター</p>
+          <p class="cv-title">Moderating role of biological explanation in relationship between men’s gender self-esteem and attitudes toward lesbians.</p>
+          <p class="cv-meta">Suzuki, A. & Ikegami The 14th Annual Meeting of the Society for Personality and Social Psychology, Program Book, D331, pp.230. Ernest N. Morial Convention Center (New Orleans, LA)
+Poster</p>
+        </div>
+     </div>
+
+     <div class="cv-item">
+        <span class="cv-year">2012</span>
+        <div>
+          <p class="cv-title">男性異性愛者のジェンダー自尊心と同性愛者に対する態度</p>
+          <p class="cv-meta">鈴木文子・池上知子　日本社会心理学会第53回大会　発表論文集pp.306.　於つくば国際会議場　ポスター</p>
+          <p class="cv-title">女性異性愛者のジェンダー自尊心とレズビアンに対する態度</p>
+          <p class="cv-meta">鈴木文子・池上知子　日本グループ・ダイナミックス学会第59回大会　発表論文集pp.174-175.　於京都大学　ポスター</p>
+        </div>
+     </div>
+
+     <div class="cv-item">
+        <span class="cv-year">2011</span>
+        <div>
+          <p class="cv-title">ジェンダー自尊心と女性同性愛者に対する態度―女性同性愛者の外見がもたらす影響―</p>
+          <p class="cv-meta">鈴木文子・池上知子　日本社会心理学会第52回大会　発表論文集pp.38.　於名古屋大学　口頭</p>
+        </div>
+     </div>
+
+     <div class="cv-item">
+        <span class="cv-year">2010</span>
+        <div>
+          <p class="cv-title">ジェンダー自尊心と同性愛者に対する態度の関係―同性愛者の外見がジェンダー自尊心に与える影響―</p>
+          <p class="cv-meta">鈴木文子・池上知子　日本社会心理学会第51回大会　発表論文集pp.20-21.　於広島大学　口頭</p>
+        </div>
+     </div>
+
+     <div class="cv-item">
+        <span class="cv-year">2009</span>
+        <div>
+          <p class="cv-title">メディアにおける同性愛表現への接触と同性愛者に対する態度</p>
+          <p class="cv-meta">鈴木文子・池上知子　日本社会心理学会第50回大会・日本グループ・ダイナミックス学会第56回大会合同大会　発表論文集pp.468-469.　於大阪大学　ポスター</p>
+        </div>
+     </div>
+
+    </div>
+
+    <!-- 賞罰 -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">賞罰</h2>
+
+      <div class="cv-item">
+        <span class="cv-year">2019</span>
+        <div>
+          <p class="cv-title">2018年度　関西心理学会第130回大会　研究奨励賞</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2009</span>
+        <div>
+          <p class="cv-title">2008年度　大阪市立大学文学部・文学研究科教育促進支援機構　優秀卒業論文賞</p>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 講演等 -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">講演等</h2>
+
+      <div class="cv-item">
+        <span class="cv-year">2023</span>
+        <div>
+          <p class="cv-title">人は自身とは異なる性指向とどのように向き合うのか―異性愛者の同性愛者に対する態度研究から―</p>
+          <p class="cv-meta">【講演】大阪公立大学　性愛プロジェクト講演会</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2022</span>
+        <div>
+          <p class="cv-title">同性愛者からカミングアウトされたら？―異性愛者の反応を心理学的な視点から考える―</p>
+          <p class="cv-meta">【講演】滋賀県立大学人間文化セミナー</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2017</span>
+        <div>
+          <p class="cv-title">親友からカミングアウトをされた異性愛者はどのように反応するのか？－その背景にある心理的メカニズム－</p>
+          <p class="cv-meta">【講演】らいとぴあ21　連続セミナー企画　「差別するこころを科学する」第２回「差別する感情と意識を解剖する」</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2017</span>
+        <div>
+          <p class="cv-title">分科会＜性と人権＞「性的マイノリティを包摂した学校づくりをめざして　2017～当事者の経験に学ぶ～」</p>
+          <p class="cv-meta">【講演】府立人研　夏季セミナー</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2016</span>
+        <div>
+          <p class="cv-title">知って欲しいわたしのこと～学校でできるアプローチとは～</p>
+          <p class="cv-meta">【講演】守口市人権教育研究協議会　合同学習会（男女共生教育）</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2016</span>
+        <div>
+          <p class="cv-title">心理学検定特１級 取得</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2016</span>
+        <div>
+          <p class="cv-title"> When and How Do Heterosexual Women Become Tolerant of Lesbians?: The Role of Gender Self-esteem and Perceived Controllability</p>
+          <p class="cv-meta">【研究発表】ＩＳ研究交流セミナー2015　第２回</p>
+        </div>
+      </div>
+
+      <div class="cv-item">
+        <span class="cv-year">2010</span>
+        <div>
+          <p class="cv-title">The media's role in the formation of attitudes toward gay men and lesbian women.</p>
+          <p class="cv-meta">【報告書】Studies of International Urban Society: Compilation of Papers and Seminar Proceedings. Pp.103-113.</p>
+        </div>
+      </div>
+
+
+
+    </div>
+
+    <!-- 参加学会 -->
+    <div class="cv-section">
+      <h2 class="cv-section-title">所属学会</h2>
+        <div class="cv-item">
+        <span class="cv-year"></span>
+        <div>
+          <p class="cv-title">日本社会心理学会</p>
+          <p class="cv-title">日本心理学会</p>
+          <p class="cv-title">Society for Personality and Social Psychology</p>
+          <p class="cv-title">日本グループ・ダイナミックス学会</p>
+          <p class="cv-title">関西心理学会</p>
+          <p class="cv-title">産業・組織心理学会</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

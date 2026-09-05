@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog | SUZUKI LAB</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --serif: 'EB Garamond', 'Noto Serif JP', serif;
+      --sans:  'Noto Sans JP', sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #F8F5EF;
+      font-family: var(--sans);
+    }
+
+    nav {
+      background: #FDFBF8;
+      border-bottom: 1px solid #E2DDD5;
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav ul { list-style: none; display: flex; gap: 32px; }
+
+    nav a {
+      text-decoration: none;
+      color: #6B6760;
+      font-size: 13px;
+      letter-spacing: 0.1em;
+    }
+
+    nav a:hover { color: #2C2A26; }
+
+    .nav-logo {
+      font-size: 16px;
+      letter-spacing: 0.06em;
+      color: #2C2A26;
+      text-decoration: none;
+    }
+
+    .page-hero {
+      background: #F8F5EF;
+      border-bottom: 1px solid #E2DDD5;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .page-hero-label {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: #A09C96;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .page-hero-title {
+      font-family: var(--serif);
+      font-size: 48px;
+      font-weight: 400;
+      color: #2C2A26;
+      letter-spacing: 0.06em;
+    }
+
+    .content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 3rem;
+      font-size: 13px;
+      color: #6B6760;
+      text-decoration: none;
+      letter-spacing: 0.05em;
+    }
+
+    .back-link:hover { color: #2C2A26; }
+
+    /* カテゴリフィルター */
+    .filter {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 2.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      font-size: 11px;
+      padding: 5px 14px;
+      border: 1px solid #E2DDD5;
+      border-radius: 20px;
+      color: #6B6760;
+      background: transparent;
+      cursor: pointer;
+      letter-spacing: 0.05em;
+      transition: all 0.2s;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: #2C2A26;
+      color: #FFFFFF;
+      border-color: #2C2A26;
+    }
+
+    /* 記事リスト */
+    .post-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .post-item {
+      display: grid;
+      grid-template-columns: 90px 1fr;
+      gap: 1.5rem;
+      padding: 1.5rem 0;
+      border-top: 1px solid #E2DDD5;
+      text-decoration: none;
+      color: inherit;
+      transition: opacity 0.2s;
+    }
+
+    .post-item:last-child { border-bottom: 1px solid #E2DDD5; }
+    .post-item:hover { opacity: 0.6; }
+
+    .post-date {
+      font-family: var(--serif);
+      font-size: 12px;
+      color: #A09C96;
+      font-style: italic;
+      padding-top: 3px;
+    }
+
+    .post-category {
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #A09C96;
+      margin-bottom: 4px;
+    }
+
+    .post-title {
+      font-size: 15px;
+      font-weight: 500;
+      color: #2C2A26;
+      margin-bottom: 6px;
+      line-height: 1.5;
+    }
+
+    .post-excerpt {
+      font-size: 12px;
+      color: #6B6760;
+      line-height: 1.7;
+    }
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">SUZUKI LAB</a>
+    <ul>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-hero">
+    <p class="page-hero-label">Ordinary</p>
+    <h1 class="page-hero-title">Blog</h1>
+  </div>
+
+  <div class="content">
+
+    <a class="back-link" href="index.html">← Home</a>
+
+    <!-- カテゴリフィルター -->
+    <div class="filter">
+     <!--
+      <button class="filter-btn active">すべて</button>
+      <button class="filter-btn">本</button>
+      <button class="filter-btn">ドラマ</button>
+      <button class="filter-btn">映画</button>
+      <button class="filter-btn">日常</button>
+      -->
+    </div>
+
+    <!-- 記事リスト -->
+    <div class="post-list">
+
+      <a class="post-item" href="blog01.html">
+        <span class="post-date">2026.09.05</span>
+        <div>
+         <!-- <p class="post-category"></p> -->
+          <p class="post-title">サイトを開設しました</p>
+          <p class="post-excerpt">自分の研究やそれ以外のことなど・・・</p>
+        </div>
+      </a>
+
+      
+
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What's in the bag? | SUZUKI LAB</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --serif: 'EB Garamond', 'Noto Serif JP', serif;
+      --sans:  'Noto Sans JP', sans-serif;
+      --accent: #E0A458;
+      --accent-soft: rgba(224, 164, 88, 0.14);
+      --pink: #D07EA6;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #2C2A26;
+      font-family: var(--sans);
+      color: #E8E4DD;
+    }
+
+    nav {
+      background: #1E1D1A;
+      border-bottom: 1px solid #3D3B36;
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav ul { list-style: none; display: flex; gap: 32px; }
+
+    nav a {
+      text-decoration: none;
+      color: #6B6760;
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      transition: color 0.2s;
+    }
+
+    nav a:hover { color: #FFFFFF; }
+
+    .nav-logo {
+      font-size: 16px;
+      letter-spacing: 0.06em;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    /* ヒーロー */
+    .page-hero {
+      position: relative;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(224,164,88,0.16), transparent 60%),
+        #1E1D1A;
+      padding: 4rem 2rem 3.5rem;
+      text-align: center;
+      border-bottom: 1px solid #3D3B36;
+      overflow: hidden;
+    }
+
+    .hero-emoji {
+      font-size: 56px;
+      line-height: 1;
+      display: inline-block;
+      margin-bottom: 1rem;
+      filter: drop-shadow(0 6px 14px rgba(0,0,0,0.4));
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-8px); }
+    }
+
+    .page-hero-label {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .page-hero-title {
+      font-family: var(--serif);
+      font-size: 46px;
+      font-weight: 400;
+      color: #FFFFFF;
+      letter-spacing: 0.04em;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-meta {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid #3D3B36;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      color: #D5CFC5;
+    }
+
+    .content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 3rem;
+      font-size: 13px;
+      color: #6B6760;
+      text-decoration: none;
+      letter-spacing: 0.05em;
+      transition: color 0.2s;
+    }
+
+    .back-link:hover { color: var(--accent); }
+
+    /* セクション見出し */
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-head .icon { font-size: 22px; line-height: 1; }
+
+    .section-head h2 {
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 500;
+      color: #FFFFFF;
+      letter-spacing: 0.03em;
+    }
+
+    /* 概要 */
+    .about {
+      position: relative;
+      background: linear-gradient(135deg, rgba(224,164,88,0.10), rgba(30,29,26,0.4));
+      border: 1px solid #3D3B36;
+      border-radius: 14px;
+      padding: 1rem 2rem;
+      margin-bottom: 4rem;
+    }
+
+    .about-text {
+      font-size: 14.5px;
+      color: #C9C3B9;
+      line-height: 1.2;
+    }
+
+     .about-text-sub {
+      font-size: 14.5px;
+      color: #ee9d13;
+      line-height: 1.2;
+    }
+
+    /* 流れ（タイムライン） */
+    .flow-list {
+      position: relative;
+      margin: 0 0 4rem;
+      padding-left: 8px;
+    }
+
+    .flow-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 46px 1fr;
+      gap: 0 1.1rem;
+      padding: 0 0 1.6rem;
+    }
+
+    /* 番号どうしをつなぐ縦線 */
+    .flow-item:not(:last-child)::before {
+      content: "";
+      position: absolute;
+      left: 22px;
+      top: 44px;
+      bottom: -2px;
+      width: 2px;
+      background: linear-gradient(#3D3B36, #3D3B36);
+    }
+
+    .flow-num {
+      position: relative;
+      z-index: 1;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--serif);
+      font-size: 17px;
+      color: var(--accent);
+      background: #1E1D1A;
+      border: 2px solid var(--accent);
+      transition: transform 0.2s, background 0.2s, color 0.2s;
+    }
+
+    .flow-card {
+      background: #26241F;
+      border: 1px solid #3D3B36;
+      border-radius: 12px;
+      padding: 0.9rem 1.2rem;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .flow-item:hover .flow-card {
+      transform: translateX(4px);
+      border-color: var(--accent);
+      box-shadow: 0 8px 22px rgba(0,0,0,0.35);
+    }
+
+    .flow-item:hover .flow-num {
+      background: var(--accent);
+      color: #1E1D1A;
+      transform: scale(1.08);
+    }
+
+    .flow-time {
+      display: inline-block;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .flow-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 5px;
+    }
+
+    .flow-desc {
+      font-size: 12.5px;
+      color: #9E988D;
+      line-height: 1.75;
+    }
+
+    /* 振り返り */
+    .reflection-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .reflection-item {
+      position: relative;
+      padding: 1.1rem 1.2rem 1.1rem 3rem;
+      background: #1E1D1A;
+      border: 1px solid #3D3B36;
+      border-radius: 12px;
+      font-size: 13.5px;
+      color: #C9C3B9;
+      line-height: 1.7;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .reflection-item::before {
+      content: "Q";
+      position: absolute;
+      left: 1rem;
+      top: 1rem;
+      font-family: var(--serif);
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--pink);
+    }
+
+    .reflection-item:hover {
+      transform: translateY(-3px);
+      border-color: var(--pink);
+    }
+
+    @media (max-width: 560px) {
+      .page-hero-title { font-size: 34px; }
+      .reflection-list { grid-template-columns: 1fr; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">SUZUKI LAB</a>
+    <ul>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="index.html#blog">Blog</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-hero">
+    <p class="page-hero-label">Psychology Game</p>
+    <h1 class="page-hero-title">What's in the bag？ゲーム</h1>
+    <div class="hero-meta">
+      <span class="chip">⏱ 約50分</span>
+      <span class="chip">👥 4〜6人程度</span>
+      <span class="chip">🗣 対話ワーク</span>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <a class="back-link" href="games.html">← Games</a>
+
+    <!-- 概要 -->
+    <div class="section-head">
+      <h2>このゲームについて</h2>
+    </div>
+    <div class="about">
+      <p class="about-text">
+        集団の中での「葛藤」や「説得」を疑似体験するゲームです。異なる指令を受けたプレイヤーが、他の人にバレないように指令の遂行を目指します。
+      </p>
+    </div>
+
+
+    <!-- 概要 -->
+    <div class="section-head">
+      <h2>準備</h2>
+    </div>
+    <div class="about">
+      <p class="about-text">
+        ゲームマスター：1名
+        プレイヤー：４～６名（以下は、５名の場合）
+      </p>
+    </div>
+
+
+
+    <!-- 流れ -->
+    <div class="section-head">
+      <span class="icon">🧭</span>
+      <h2>大まかな流れ</h2>
+    </div>
+    <div class="flow-list">
+
+      <div class="flow-item">
+        <div class="flow-num">01</div>
+        <div class="flow-card">
+          <span class="flow-time">5 MIN</span>
+          <p class="flow-name">宝物を考える</p>
+          <p class="flow-desc">各自、大切な宝物を3つ選んでメモする。できれば簡単な理由も。</p>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-num">02</div>
+        <div class="flow-card">
+          <span class="flow-time">5 MIN</span>
+          <p class="flow-name">ルール説明</p>
+          <p class="flow-desc">ゲームの流れと特別ルール（追求チャンス）を説明する。</p>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-num">03</div>
+        <div class="flow-card">
+          <span class="flow-time">3 MIN</span>
+          <p class="flow-name">指令の配布</p>
+          <p class="flow-desc">各自に秘密の指令が配られる。指令の内容は他のプレイヤーに明かしてはいけない。</p>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-num">04</div>
+        <div class="flow-card">
+          <span class="flow-time">20 MIN</span>
+          <p class="flow-name">会話スタート</p>
+          <p class="flow-desc">自己紹介と宝物の紹介から始まり、鞄に入れる宝物を話し合いで決めていく。</p>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-num">05</div>
+        <div class="flow-card">
+          <span class="flow-time">5 MIN</span>
+          <p class="flow-name">終了・発表</p>
+          <p class="flow-desc">指令を達成できたプレイヤーを確認する。</p>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-num">06</div>
+        <div class="flow-card">
+          <span class="flow-time">10 MIN</span>
+          <p class="flow-name">振り返り</p>
+          <p class="flow-desc">ゲームを通じて感じたことを共有する。</p>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-num">07</div>
+        <div class="flow-card">
+          <span class="flow-time">5 MIN</span>
+          <p class="flow-name">解説</p>
+          <p class="flow-desc">ゲームの趣旨と心理学的な背景を説明する。</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 振り返りの問い -->
+    <div class="section-head">
+      <span class="icon">💬</span>
+      <h2>振り返りの問い</h2>
+    </div>
+    <div class="reflection-list">
+      <div class="reflection-item">自分の意見は通しましたか？それとも折れましたか？</div>
+      <div class="reflection-item">なぜそのような行動をとりましたか？</div>
+      <div class="reflection-item">他のプレイヤーの発言に対して、どう感じましたか？</div>
+      <div class="reflection-item">話し合いの中で葛藤はありましたか？</div>
+    </div>
+
+  </div>
+
+</body>
+</html>

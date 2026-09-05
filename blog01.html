@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>サイトを開設しました | SUZUKI LAB</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --serif: 'EB Garamond', 'Noto Serif JP', serif;
+      --sans:  'Noto Sans JP', sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #F8F5EF;
+      font-family: var(--sans);
+    }
+
+    nav {
+      background: #FDFBF8;
+      border-bottom: 1px solid #E2DDD5;
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav ul { list-style: none; display: flex; gap: 32px; }
+
+    nav a {
+      text-decoration: none;
+      color: #6B6760;
+      font-size: 13px;
+      letter-spacing: 0.1em;
+    }
+
+    nav a:hover { color: #2C2A26; }
+
+    .nav-logo {
+      font-size: 16px;
+      letter-spacing: 0.06em;
+      color: #2C2A26;
+      text-decoration: none;
+    }
+
+    /* 記事ヘッダー */
+    .post-header {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 4rem 2rem 2rem;
+      border-bottom: 1px solid #E2DDD5;
+    }
+
+    .post-meta {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .post-date {
+      font-family: var(--serif);
+      font-size: 13px;
+      color: #A09C96;
+      font-style: italic;
+    }
+
+    .post-category {
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #A09C96;
+    }
+
+    .post-title {
+      font-family: var(--serif);
+      font-size: 32px;
+      font-weight: 400;
+      color: #2C2A26;
+      line-height: 1.4;
+    }
+
+    /* 記事本文 */
+    .post-body {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+    }
+
+    .post-body p {
+      font-size: 15px;
+      color: #2C2A26;
+      line-height: 2;
+      margin-bottom: 1.5rem;
+    }
+
+    .post-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* フッターナビ */
+    .post-footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem;
+      border-top: 1px solid #E2DDD5;
+    }
+
+    .back-link {
+      font-size: 13px;
+      color: #6B6760;
+      text-decoration: none;
+    }
+
+    .back-link:hover { color: #2C2A26; }
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">SUZUKI LAB</a>
+    <ul>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+  </nav>
+
+  <article>
+
+    <div class="post-header">
+      <div class="post-meta">
+        <span class="post-date">2026.09.05</span>
+        <span class="post-category">Ordinary</span>
+      </div>
+      <h1 class="post-title">サイトを開設しました</h1>
+    </div>
+
+    <div class="post-body">
+      <p>　自分の研究やそれ以外のことなどを発信してみようかと思い、サイトを開設してみました。</p>
+      <p>　あくまで趣味の範疇ですが、自分で作った謎解きやゲームも公開できたらなと思います。このBlogではあまり意味のないこと、ふと思ったけど特に誰に話すでもないことをつぶやこうかなと思います。</p>
+    </div>
+
+    <div class="post-footer">
+      <a class="back-link" href="blog.html">← Blog一覧に戻る</a>
+    </div>
+
+  </article>
+
+</body>
+</html>

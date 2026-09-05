@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Games | SUZUKI LAB</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --serif: 'EB Garamond', 'Noto Serif JP', serif;
+      --sans:  'Noto Sans JP', sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #2C2A26;
+      font-family: var(--sans);
+    }
+
+    nav {
+      background: #1E1D1A;
+      border-bottom: 1px solid #3D3B36;
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 32px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #6B6760;
+      font-size: 13px;
+      letter-spacing: 0.1em;
+    }
+
+    nav a:hover { color: #FFFFFF; }
+
+    .nav-logo {
+      font-size: 16px;
+      letter-spacing: 0.06em;
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .page-hero {
+      background: #1E1D1A;
+      padding: 4rem 2rem;
+      text-align: center;
+      border-bottom: 1px solid #3D3B36;
+    }
+
+    .page-hero-label {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: #6B6760;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .page-hero-title {
+      font-family: var(--serif);
+      font-size: 48px;
+      font-weight: 400;
+      color: #FFFFFF;
+      letter-spacing: 0.06em;
+    }
+
+    .content {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 2rem;
+      font-size: 13px;
+      color: #6B6760;
+      text-decoration: none;
+      letter-spacing: 0.05em;
+    }
+
+    .back-link:hover { color: #FFFFFF; }
+
+    .section-label {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: #6B6760;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: 32px;
+      font-weight: 400;
+      color: #FFFFFF;
+      margin-bottom: 2rem;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .game-card {
+      background: #1E1D1A;
+      border: 1px solid #3D3B36;
+      border-radius: 12px;
+      padding: 1.5rem;
+      text-decoration: none;
+      display: block;
+      transition: border-color 0.2s;
+    }
+
+    .game-card:hover {
+      border-color: #6B6760;
+    }
+
+    .game-num {
+      font-family: var(--serif);
+      font-size: 14px;
+      color: #3D3B36;
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+
+    .game-name {
+      font-size: 25px;
+      font-weight: 500;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+
+    .game-desc {
+      font-size: 12px;
+      color: #6B6760;
+      line-height: 1.7;
+    }
+
+    .game-tag {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #6B6760;
+      border-bottom: 1px solid #3D3B36;
+      padding-bottom: 2px;
+    }
+    
+    .coming-soon {
+        opacity: 0.4;
+        cursor: default;
+        pointer-events: none;
+    }
+
+
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">SUZUKI LAB</a>
+    <ul>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-hero">
+    <p class="page-hero-label">Interactive</p>
+    <h1 class="page-hero-title">Games</h1>
+  </div>
+
+  <div class="content">
+
+    <a class="back-link" href="index.html">← Home</a>
+   
+    <!-- 心理学ゲーム -->
+    <p class="section-label">Psychology Games</p>
+    <h2 class="section-title">ゲーム</h2>
+
+    <div class="games-grid">
+
+<!--
+      <a class="game-card" href="G01whatsinbag.html">
+        <div class="game-num">2026/08/13 upload</div>
+        <p class="game-name">What's in the bag？</p>
+        <p class="game-desc">話し合いの場での葛藤を疑似体験する</p>
+        <span class="game-tag">心理ゲーム・対面・4～6人</span>
+      </a>
+-->
+
+
+  <div class="game-card coming-soon">
+    <div class="game-num">01</div>
+    <p class="game-name">準備中</p>
+    <p class="game-desc">近日公開予定です。</p>
+    <span class="game-tag">Coming Soon</span>
+  </div>
+
+    </div>
+
+    <!-- 謎解き -->
+    <p class="section-label" style="margin-top: 4rem;">Mystery & Puzzles</p>
+    <h2 class="section-title">謎解き</h2>
+
+    <div class="games-grid">
+
+      <div class="game-card coming-soon">
+        <div class="game-num">01</div>
+        <p class="game-name">準備中</p>
+        <p class="game-desc">近日公開予定です。</p>
+        <span class="game-tag">Coming Soon</span>
+      </div>
+
+    </div>
+
+  </div>

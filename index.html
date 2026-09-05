@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>SUZUKI LAB SITE</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  
+<style>
+
+:root {
+  --serif: 'EB Garamond', 'Noto Serif JP', serif;
+  --sans:  'Noto Sans JP', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #F8F5EF;
+  font-family: var(--sans);
+}
+
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  box-shadow: 0 0 40px rgba(0,0,0,0.1);
+}
+
+
+nav {
+  background: #FDFBF8;
+  border-bottom: 1px solid #E2DDD5;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #6B6760;
+  font-size: 15px;
+  letter-spacing: 0.1em;
+}
+
+nav a:hover {
+  color: #2C2A26;
+}
+
+.nav-logo {
+  font-size: 20px;
+  letter-spacing: 0.06em;
+  color: #2C2A26;
+  text-decoration: none;
+}
+
+/* ヒーロー：幅100%で背景画像を全画面に */
+.hero {
+  width: 100%;
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0, 0, 0, 0.674)), url('bg8.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+/* 中身だけmax-widthで制限 */
+.hero-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.site-title {
+  font-family: var(--serif);
+  font-size: 70px;
+  font-weight: 400;
+  color: #FFFFFF;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  margin-bottom: 1.5rem;
+}
+
+.hero-label {
+  font-size: 15px;
+  letter-spacing: 0.18em;
+  color: #C0BDB8;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.hero-name {
+  font-family: var(--serif);
+  font-size: 42px;
+  font-weight: 400;
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+}
+
+.hero-affil {
+  font-size: 13px;
+  color: #C0BDB8;
+  border-left: 2px solid #C0BDB8;
+  padding-left: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-bio {
+  font-size: 14px;
+  color: #C0BDB8;
+  line-height: 1.9;
+  margin-top: 1.5rem;
+}
+
+.avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.avatar-initial {
+  font-family: var(--serif);
+  font-size: 48px;
+  font-weight: 400;
+  color: #FFFFFF;
+  letter-spacing: 0.1em;
+  line-height: 1;
+}
+
+.avatar-name {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+}
+
+
+.world-light {
+  background: #F8F5EF;
+}
+
+.world-gray {
+  background: #ffffff;
+}
+
+.hero-nav {
+  display: flex;
+}
+
+.hero-nav-item {
+  flex: 1;
+  padding: 3rem 2rem;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: background 0.2s;
+  border-top: 1px solid #E2DDD5;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-nav-item:hover {
+  background: #EDE9E1;
+}
+
+.hero-nav-item.dark {
+  background: #2C2A26;
+  border-top: 1px solid #3D3B36;
+}
+
+.hero-nav-item.dark:hover {
+  background: #3D3B36;
+}
+
+.hero-nav-label {
+  font-family: var(--serif);
+  font-size: 38px;
+  font-weight: 400;
+  color: #2C2A26;
+  letter-spacing: 0.06em;
+}
+
+.hero-nav-item.dark .hero-nav-label {
+  color: #FFFFFF;
+}
+
+.hero-nav-sub {
+  font-size: 18px;
+  color: #A09C96;
+  letter-spacing: 0.08em;
+}
+
+.hero-nav-item.dark .hero-nav-sub {
+  color: #6B6760;
+}
+
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+  <nav>
+    <a class="nav-logo" href="index.html">Home</a>
+    <ul>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+  </nav>
+
+  <div class="world-light">
+
+    <section class="hero">
+      <div class="hero-inner">
+
+        <div class="hero-text">
+          <p class="site-title">SUZUKI LAB</p>
+          <p class="hero-label">Psychologist & Researcher</p>
+          <h1 class="hero-name">鈴木文子</h1>
+          <p class="hero-bio">
+            研究所の研究員をしつつ、大学での非常勤講師等を兼任している者です<br>
+            社会心理学に関連したりしなかったりするゲームや謎解きコンテンツも制作しています<br>
+            ※当サイトでの発信内容は、所属する組織と関係ありません
+          </p>
+        </div>
+
+<!-- 
+        <div class="hero-visual">
+            <div class="avatar">
+            <span class="avatar-initial">A</span>
+            <span class="avatar-name">Suzuki</span>
+            </div>
+        </div>
+-->
+
+      </div>
+    </section>
+
+    <div class="hero-nav">
+      <a class="hero-nav-item" href="research.html">
+        <span class="hero-nav-label">Research</span>
+        <span class="hero-nav-sub">略歴・研究業績</span>
+      </a>
+      <a class="hero-nav-item dark" href="games.html">
+        <span class="hero-nav-label">Games</span>
+        <span class="hero-nav-sub">ゲーム・謎解き</span>
+      </a>
+    </div>
+
+  </div><!-- world-lightここまで -->
+  
+
+  <div class="world-gray">
+    <p style="color:rgb(41, 41, 41); padding:2rem;">お問い合わせ先（★を＠に） suzukilab.dialogue★gmail.com</p>
+  </div>
+  </div><!-- wrapperここまで -->
+
+</body>
+
+
+
+</html>
